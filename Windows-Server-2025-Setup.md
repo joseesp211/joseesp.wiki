@@ -1,4 +1,4 @@
-# Windows Active Directory Lab
+# Windows Server 2025 Setup
 ###
 
 This project documents my practical experience using Windows Active Directory and Windows Server environments. It demonstrates foundational skills in setting up a domain, installing Active Directory Domain Services and Domain Name Services (DNS) roles and features, creating a new forest and domain, and setting the server as the local network DNS server. 
