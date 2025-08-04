@@ -9,6 +9,7 @@ This project documents my practical experience using Windows Active Directory an
 ## Environments Used
 ###
 * Windows Server 2025
+* DNS
 ## Project walkthrough:
 ###
 I started by changing the server's IPv4 address from dynamically configured to a static IP address. A static IP address for the domain controller is crucial as it helps maintain network reliability. 
