@@ -1,6 +1,6 @@
 # Windows Active Directory Lab
 
-This project demonstrates my foundational skills using Windows Active Directory and Powershell to create users, groups, and computers for a domain. 
+In this lab, I created and managed different types of accounts using Active Directory and Windows Powershell. Active Directory allow us to create new users, groups, organizational units along with other categories that are useful when managing different groups that require different permissions that allow them to do their job. Accounts created on Active Directory can be used on any computer that is in the system’s domain. 
 
 ### Utilities Used
 * Windows Active Directory
@@ -14,6 +14,12 @@ This project demonstrates my foundational skills using Windows Active Directory 
 
 I started by going to the Tools section and clicking on Active Directory Users and Computers. 
 <img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/2c715e9d-7c0a-4844-b37a-bb91f07995ad" />
+
+
+In this step, I created another administrator account under my name that can log in on any computer in the domain and do anything that can requires administrator privileges. To do so, I had to make the user be a part of the Administrators group.  
+
+<img width="1021" height="767" alt="image" src="https://github.com/user-attachments/assets/3c72164f-9320-4723-ad89-2855e19e8849" />
+<img width="1020" height="759" alt="image" src="https://github.com/user-attachments/assets/dd62d6b1-139b-483d-8ba7-3c9d294810de" />
 
 
 
